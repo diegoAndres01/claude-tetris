@@ -85,6 +85,9 @@ Después abre `http://localhost:8000` en el navegador.
 | `↓`       | Soft drop (bajar más rápido)      |
 | `Espacio` | Hard drop (caída instantánea)     |
 | `P`       | Pausar / reanudar                 |
+| `T`       | Alternar modo claro / oscuro      |
+
+También hay un botón en el panel lateral para cambiar de tema. La preferencia se guarda en `localStorage`; por defecto se usa el esquema de color del sistema.
 
 ---
 
